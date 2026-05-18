@@ -1,0 +1,10 @@
+numpy>=1.21
+Pillow>=9.0
+matplotlib>=3.5
+# 可选：如果希望运行真实 CKKS 同态加密推理，请安装 TenSEAL。
+# TenSEAL 在部分 Python 版本或系统上可能需要单独处理安装问题。
+# tenseal>=0.3.14
+# 可选：如果希望使用 sklearn digits 数据集。
+# scikit-learn>=1.0
+
+pillow

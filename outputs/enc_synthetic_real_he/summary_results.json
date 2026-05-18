@@ -1,0 +1,41 @@
+{
+  "encryption_based_solution": {
+    "name": "encryption_based_solution",
+    "metrics": {
+      "experiment": "encryption_based_solution",
+      "dataset": "synthetic",
+      "model": "SquareMLP: Linear -> Square -> Linear",
+      "train_seconds": 0.07219929999882879,
+      "plaintext_accuracy": 0.9933333333333333,
+      "plaintext_loss": 0.01716632807482246,
+      "plaintext_inference_seconds_total": 0.00015460000031453092,
+      "plaintext_inference_seconds_per_sample": 5.153333343817697e-07,
+      "he_mode": "HE-MOCK",
+      "he_eval_samples": 50,
+      "he_accuracy": 0.98,
+      "he_inference_seconds_total": 0.0016596999994362704,
+      "he_inference_seconds_per_sample": 3.319399998872541e-05,
+      "logit_mae_plain_vs_he": 1.934424842531257e-15,
+      "logit_max_abs_error_plain_vs_he": 2.1316282072803006e-14,
+      "ckks_context": {
+        "mode": "HE-MOCK",
+        "poly_modulus_degree": 8192,
+        "coeff_mod_bit_sizes": [
+          31,
+          26,
+          26,
+          26,
+          26,
+          26,
+          26,
+          31
+        ],
+        "global_scale_power": 26,
+        "real_he_requested": true,
+        "real_he_enabled": false,
+        "tenseal_available": false
+      }
+    },
+    "output_dir": "outputs\\enc_synthetic_real_he\\experiment_1_encryption_based"
+  }
+}

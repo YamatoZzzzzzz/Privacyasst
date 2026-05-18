@@ -1,0 +1,31 @@
+{
+  "experiment": "encryption_based_solution",
+  "dataset": "synthetic",
+  "model": "SquareMLP: Linear -> Square -> Linear",
+  "train_seconds": 0.12170359999981883,
+  "plaintext_accuracy": 0.9966666666666667,
+  "plaintext_loss": 0.011684574836571497,
+  "plaintext_inference_seconds_total": 0.00020650000078603625,
+  "plaintext_inference_seconds_per_sample": 6.883333359534542e-07,
+  "he_mode": "HE-MOCK",
+  "he_eval_samples": 120,
+  "he_accuracy": 1.0,
+  "he_inference_seconds_total": 0.004685899999458343,
+  "he_inference_seconds_per_sample": 3.9049166662152854e-05,
+  "logit_mae_plain_vs_he": 1.6166466313786523e-15,
+  "logit_max_abs_error_plain_vs_he": 1.4210854715202004e-14,
+  "ckks_context": {
+    "mode": "HE-MOCK",
+    "poly_modulus_degree": 8192,
+    "coeff_mod_bit_sizes": [
+      60,
+      40,
+      40,
+      60
+    ],
+    "global_scale_power": 40,
+    "real_he_requested": false,
+    "real_he_enabled": false,
+    "tenseal_available": false
+  }
+}

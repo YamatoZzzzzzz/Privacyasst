@@ -1,0 +1,49 @@
+{
+  "skin_color": [
+    "white",
+    "yellow",
+    "brown",
+    "black"
+  ],
+  "gender": [
+    "male",
+    "female"
+  ],
+  "hair_color": [
+    "black",
+    "grey",
+    "blond",
+    "brown"
+  ],
+  "race": [
+    "Caucasian",
+    "Asian",
+    "Negroid",
+    "Latino"
+  ],
+  "age_group": [
+    "child",
+    "young",
+    "middle-aged",
+    "old-aged"
+  ],
+  "eye_color": [
+    "brown",
+    "black",
+    "hazel",
+    "blue",
+    "green"
+  ],
+  "face_shape": [
+    "round",
+    "oval",
+    "square",
+    "long"
+  ],
+  "expression": [
+    "neutral",
+    "smiling",
+    "serious",
+    "calm"
+  ]
+}

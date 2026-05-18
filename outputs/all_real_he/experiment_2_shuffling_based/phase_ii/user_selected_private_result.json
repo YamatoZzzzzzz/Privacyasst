@@ -1,0 +1,6 @@
+{
+  "index": 6,
+  "image_path": "outputs\\all_real_he\\experiment_2_shuffling_based\\phase_ii\\real_private_user_image.png",
+  "mask_path": "outputs\\all_real_he\\experiment_2_shuffling_based\\phase_ii\\segmentation_outputs\\mask_0006.png",
+  "overlay_path": "outputs\\all_real_he\\experiment_2_shuffling_based\\phase_ii\\segmentation_outputs\\overlay_0006.png"
+}

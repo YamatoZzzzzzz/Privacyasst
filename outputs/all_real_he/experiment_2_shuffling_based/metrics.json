@@ -1,0 +1,25 @@
+{
+  "experiment": "shuffling_based_solution",
+  "d_forged_images": 30,
+  "total_images_submitted": 31,
+  "phase_i_seconds": 0.1758447000011074,
+  "phase_ii_seconds": 0.11006479999923613,
+  "quasi_identifiers": [
+    "hair_color",
+    "eye_color",
+    "age_group"
+  ],
+  "sensitive_attributes": [
+    "gender",
+    "race"
+  ],
+  "max_t_by_sensitive_attr": {
+    "gender": 0.5161290322580645,
+    "race": 0.838709677419355
+  },
+  "num_equivalence_classes": 28,
+  "real_shuffled_index_user_only": 6,
+  "submitted_grid_user_view": "outputs\\all_real_he\\experiment_2_shuffling_based\\submitted_images_grid_user_view.png",
+  "segmentation_overlay_grid_user_view": "outputs\\all_real_he\\experiment_2_shuffling_based\\segmentation_overlay_grid_user_view.png",
+  "note": "红框标注仅为用户本地查看；真实协议中该索引不应暴露给 LLM 或工具。"
+}

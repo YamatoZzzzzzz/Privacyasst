@@ -1,0 +1,70 @@
+{
+  "encryption_based_solution": {
+    "name": "encryption_based_solution",
+    "metrics": {
+      "experiment": "encryption_based_solution",
+      "dataset": "synthetic",
+      "model": "SquareMLP: Linear -> Square -> Linear",
+      "train_seconds": 0.11481749999984459,
+      "plaintext_accuracy": 0.9966666666666667,
+      "plaintext_loss": 0.011684574836571497,
+      "plaintext_inference_seconds_total": 0.00018280000040249433,
+      "plaintext_inference_seconds_per_sample": 6.093333346749811e-07,
+      "he_mode": "CKKS-TenSEAL",
+      "he_eval_samples": 120,
+      "he_accuracy": 1.0,
+      "he_inference_seconds_total": 16.56970000000001,
+      "he_inference_seconds_per_sample": 0.13808083333333343,
+      "logit_mae_plain_vs_he": 0.049382626712119355,
+      "logit_max_abs_error_plain_vs_he": 0.2176706863319473,
+      "ckks_context": {
+        "mode": "CKKS-TenSEAL",
+        "poly_modulus_degree": 8192,
+        "coeff_mod_bit_sizes": [
+          31,
+          26,
+          26,
+          26,
+          26,
+          26,
+          26,
+          31
+        ],
+        "global_scale_power": 26,
+        "real_he_requested": true,
+        "real_he_enabled": true,
+        "tenseal_available": true
+      }
+    },
+    "output_dir": "outputs\\all_real_he\\experiment_1_encryption_based"
+  },
+  "shuffling_based_solution": {
+    "name": "shuffling_based_solution",
+    "metrics": {
+      "experiment": "shuffling_based_solution",
+      "d_forged_images": 30,
+      "total_images_submitted": 31,
+      "phase_i_seconds": 0.1758447000011074,
+      "phase_ii_seconds": 0.11006479999923613,
+      "quasi_identifiers": [
+        "hair_color",
+        "eye_color",
+        "age_group"
+      ],
+      "sensitive_attributes": [
+        "gender",
+        "race"
+      ],
+      "max_t_by_sensitive_attr": {
+        "gender": 0.5161290322580645,
+        "race": 0.838709677419355
+      },
+      "num_equivalence_classes": 28,
+      "real_shuffled_index_user_only": 6,
+      "submitted_grid_user_view": "outputs\\all_real_he\\experiment_2_shuffling_based\\submitted_images_grid_user_view.png",
+      "segmentation_overlay_grid_user_view": "outputs\\all_real_he\\experiment_2_shuffling_based\\segmentation_overlay_grid_user_view.png",
+      "note": "红框标注仅为用户本地查看；真实协议中该索引不应暴露给 LLM 或工具。"
+    },
+    "output_dir": "outputs\\all_real_he\\experiment_2_shuffling_based"
+  }
+}

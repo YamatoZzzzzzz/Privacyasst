@@ -1,0 +1,1089 @@
+{
+  "quasi_identifiers": [
+    "hair_color",
+    "eye_color",
+    "age_group"
+  ],
+  "sensitive_attributes": [
+    "gender",
+    "race"
+  ],
+  "num_records": 31,
+  "num_equivalence_classes": 28,
+  "max_t_by_sensitive_attr": {
+    "gender": 0.5161290322580645,
+    "race": 0.838709677419355
+  },
+  "details": [
+    {
+      "sensitive_attribute": "gender",
+      "quasi_key": "grey|black|old-aged",
+      "group_size": 2,
+      "emd": 0.016129032258064502,
+      "group_distribution": {
+        "male": 0.5,
+        "female": 0.5
+      },
+      "global_distribution": {
+        "male": 0.5161290322580645,
+        "female": 0.4838709677419355
+      },
+      "indices": [
+        0,
+        25
+      ]
+    },
+    {
+      "sensitive_attribute": "gender",
+      "quasi_key": "grey|hazel|child",
+      "group_size": 2,
+      "emd": 0.4838709677419355,
+      "group_distribution": {
+        "male": 1.0,
+        "female": 0.0
+      },
+      "global_distribution": {
+        "male": 0.5161290322580645,
+        "female": 0.4838709677419355
+      },
+      "indices": [
+        1,
+        2
+      ]
+    },
+    {
+      "sensitive_attribute": "gender",
+      "quasi_key": "brown|brown|middle-aged",
+      "group_size": 1,
+      "emd": 0.4838709677419355,
+      "group_distribution": {
+        "male": 1.0,
+        "female": 0.0
+      },
+      "global_distribution": {
+        "male": 0.5161290322580645,
+        "female": 0.4838709677419355
+      },
+      "indices": [
+        3
+      ]
+    },
+    {
+      "sensitive_attribute": "gender",
+      "quasi_key": "blond|brown|child",
+      "group_size": 1,
+      "emd": 0.4838709677419355,
+      "group_distribution": {
+        "male": 1.0,
+        "female": 0.0
+      },
+      "global_distribution": {
+        "male": 0.5161290322580645,
+        "female": 0.4838709677419355
+      },
+      "indices": [
+        4
+      ]
+    },
+    {
+      "sensitive_attribute": "gender",
+      "quasi_key": "brown|black|middle-aged",
+      "group_size": 1,
+      "emd": 0.4838709677419355,
+      "group_distribution": {
+        "male": 1.0,
+        "female": 0.0
+      },
+      "global_distribution": {
+        "male": 0.5161290322580645,
+        "female": 0.4838709677419355
+      },
+      "indices": [
+        5
+      ]
+    },
+    {
+      "sensitive_attribute": "gender",
+      "quasi_key": "brown|black|child",
+      "group_size": 1,
+      "emd": 0.4838709677419355,
+      "group_distribution": {
+        "male": 1.0,
+        "female": 0.0
+      },
+      "global_distribution": {
+        "male": 0.5161290322580645,
+        "female": 0.4838709677419355
+      },
+      "indices": [
+        6
+      ]
+    },
+    {
+      "sensitive_attribute": "gender",
+      "quasi_key": "blond|brown|old-aged",
+      "group_size": 1,
+      "emd": 0.5161290322580645,
+      "group_distribution": {
+        "male": 0.0,
+        "female": 1.0
+      },
+      "global_distribution": {
+        "male": 0.5161290322580645,
+        "female": 0.4838709677419355
+      },
+      "indices": [
+        7
+      ]
+    },
+    {
+      "sensitive_attribute": "gender",
+      "quasi_key": "brown|green|old-aged",
+      "group_size": 1,
+      "emd": 0.5161290322580645,
+      "group_distribution": {
+        "male": 0.0,
+        "female": 1.0
+      },
+      "global_distribution": {
+        "male": 0.5161290322580645,
+        "female": 0.4838709677419355
+      },
+      "indices": [
+        8
+      ]
+    },
+    {
+      "sensitive_attribute": "gender",
+      "quasi_key": "blond|green|young",
+      "group_size": 1,
+      "emd": 0.5161290322580645,
+      "group_distribution": {
+        "male": 0.0,
+        "female": 1.0
+      },
+      "global_distribution": {
+        "male": 0.5161290322580645,
+        "female": 0.4838709677419355
+      },
+      "indices": [
+        9
+      ]
+    },
+    {
+      "sensitive_attribute": "gender",
+      "quasi_key": "blond|blue|old-aged",
+      "group_size": 1,
+      "emd": 0.4838709677419355,
+      "group_distribution": {
+        "male": 1.0,
+        "female": 0.0
+      },
+      "global_distribution": {
+        "male": 0.5161290322580645,
+        "female": 0.4838709677419355
+      },
+      "indices": [
+        10
+      ]
+    },
+    {
+      "sensitive_attribute": "gender",
+      "quasi_key": "grey|hazel|middle-aged",
+      "group_size": 2,
+      "emd": 0.5161290322580645,
+      "group_distribution": {
+        "male": 0.0,
+        "female": 1.0
+      },
+      "global_distribution": {
+        "male": 0.5161290322580645,
+        "female": 0.4838709677419355
+      },
+      "indices": [
+        11,
+        16
+      ]
+    },
+    {
+      "sensitive_attribute": "gender",
+      "quasi_key": "blond|hazel|old-aged",
+      "group_size": 1,
+      "emd": 0.5161290322580645,
+      "group_distribution": {
+        "male": 0.0,
+        "female": 1.0
+      },
+      "global_distribution": {
+        "male": 0.5161290322580645,
+        "female": 0.4838709677419355
+      },
+      "indices": [
+        12
+      ]
+    },
+    {
+      "sensitive_attribute": "gender",
+      "quasi_key": "brown|brown|young",
+      "group_size": 1,
+      "emd": 0.4838709677419355,
+      "group_distribution": {
+        "male": 1.0,
+        "female": 0.0
+      },
+      "global_distribution": {
+        "male": 0.5161290322580645,
+        "female": 0.4838709677419355
+      },
+      "indices": [
+        13
+      ]
+    },
+    {
+      "sensitive_attribute": "gender",
+      "quasi_key": "grey|hazel|old-aged",
+      "group_size": 1,
+      "emd": 0.5161290322580645,
+      "group_distribution": {
+        "male": 0.0,
+        "female": 1.0
+      },
+      "global_distribution": {
+        "male": 0.5161290322580645,
+        "female": 0.4838709677419355
+      },
+      "indices": [
+        14
+      ]
+    },
+    {
+      "sensitive_attribute": "gender",
+      "quasi_key": "blond|hazel|child",
+      "group_size": 1,
+      "emd": 0.5161290322580645,
+      "group_distribution": {
+        "male": 0.0,
+        "female": 1.0
+      },
+      "global_distribution": {
+        "male": 0.5161290322580645,
+        "female": 0.4838709677419355
+      },
+      "indices": [
+        15
+      ]
+    },
+    {
+      "sensitive_attribute": "gender",
+      "quasi_key": "brown|hazel|young",
+      "group_size": 1,
+      "emd": 0.5161290322580645,
+      "group_distribution": {
+        "male": 0.0,
+        "female": 1.0
+      },
+      "global_distribution": {
+        "male": 0.5161290322580645,
+        "female": 0.4838709677419355
+      },
+      "indices": [
+        17
+      ]
+    },
+    {
+      "sensitive_attribute": "gender",
+      "quasi_key": "black|black|child",
+      "group_size": 1,
+      "emd": 0.4838709677419355,
+      "group_distribution": {
+        "male": 1.0,
+        "female": 0.0
+      },
+      "global_distribution": {
+        "male": 0.5161290322580645,
+        "female": 0.4838709677419355
+      },
+      "indices": [
+        18
+      ]
+    },
+    {
+      "sensitive_attribute": "gender",
+      "quasi_key": "grey|black|young",
+      "group_size": 1,
+      "emd": 0.5161290322580645,
+      "group_distribution": {
+        "male": 0.0,
+        "female": 1.0
+      },
+      "global_distribution": {
+        "male": 0.5161290322580645,
+        "female": 0.4838709677419355
+      },
+      "indices": [
+        19
+      ]
+    },
+    {
+      "sensitive_attribute": "gender",
+      "quasi_key": "blond|blue|middle-aged",
+      "group_size": 1,
+      "emd": 0.4838709677419355,
+      "group_distribution": {
+        "male": 1.0,
+        "female": 0.0
+      },
+      "global_distribution": {
+        "male": 0.5161290322580645,
+        "female": 0.4838709677419355
+      },
+      "indices": [
+        20
+      ]
+    },
+    {
+      "sensitive_attribute": "gender",
+      "quasi_key": "brown|hazel|child",
+      "group_size": 1,
+      "emd": 0.4838709677419355,
+      "group_distribution": {
+        "male": 1.0,
+        "female": 0.0
+      },
+      "global_distribution": {
+        "male": 0.5161290322580645,
+        "female": 0.4838709677419355
+      },
+      "indices": [
+        21
+      ]
+    },
+    {
+      "sensitive_attribute": "gender",
+      "quasi_key": "blond|green|child",
+      "group_size": 1,
+      "emd": 0.5161290322580645,
+      "group_distribution": {
+        "male": 0.0,
+        "female": 1.0
+      },
+      "global_distribution": {
+        "male": 0.5161290322580645,
+        "female": 0.4838709677419355
+      },
+      "indices": [
+        22
+      ]
+    },
+    {
+      "sensitive_attribute": "gender",
+      "quasi_key": "black|blue|middle-aged",
+      "group_size": 1,
+      "emd": 0.4838709677419355,
+      "group_distribution": {
+        "male": 1.0,
+        "female": 0.0
+      },
+      "global_distribution": {
+        "male": 0.5161290322580645,
+        "female": 0.4838709677419355
+      },
+      "indices": [
+        23
+      ]
+    },
+    {
+      "sensitive_attribute": "gender",
+      "quasi_key": "black|brown|old-aged",
+      "group_size": 1,
+      "emd": 0.5161290322580645,
+      "group_distribution": {
+        "male": 0.0,
+        "female": 1.0
+      },
+      "global_distribution": {
+        "male": 0.5161290322580645,
+        "female": 0.4838709677419355
+      },
+      "indices": [
+        24
+      ]
+    },
+    {
+      "sensitive_attribute": "gender",
+      "quasi_key": "blond|black|young",
+      "group_size": 1,
+      "emd": 0.4838709677419355,
+      "group_distribution": {
+        "male": 1.0,
+        "female": 0.0
+      },
+      "global_distribution": {
+        "male": 0.5161290322580645,
+        "female": 0.4838709677419355
+      },
+      "indices": [
+        26
+      ]
+    },
+    {
+      "sensitive_attribute": "gender",
+      "quasi_key": "black|blue|old-aged",
+      "group_size": 1,
+      "emd": 0.4838709677419355,
+      "group_distribution": {
+        "male": 1.0,
+        "female": 0.0
+      },
+      "global_distribution": {
+        "male": 0.5161290322580645,
+        "female": 0.4838709677419355
+      },
+      "indices": [
+        27
+      ]
+    },
+    {
+      "sensitive_attribute": "gender",
+      "quasi_key": "brown|blue|young",
+      "group_size": 1,
+      "emd": 0.5161290322580645,
+      "group_distribution": {
+        "male": 0.0,
+        "female": 1.0
+      },
+      "global_distribution": {
+        "male": 0.5161290322580645,
+        "female": 0.4838709677419355
+      },
+      "indices": [
+        28
+      ]
+    },
+    {
+      "sensitive_attribute": "gender",
+      "quasi_key": "grey|green|young",
+      "group_size": 1,
+      "emd": 0.5161290322580645,
+      "group_distribution": {
+        "male": 0.0,
+        "female": 1.0
+      },
+      "global_distribution": {
+        "male": 0.5161290322580645,
+        "female": 0.4838709677419355
+      },
+      "indices": [
+        29
+      ]
+    },
+    {
+      "sensitive_attribute": "gender",
+      "quasi_key": "brown|brown|old-aged",
+      "group_size": 1,
+      "emd": 0.4838709677419355,
+      "group_distribution": {
+        "male": 1.0,
+        "female": 0.0
+      },
+      "global_distribution": {
+        "male": 0.5161290322580645,
+        "female": 0.4838709677419355
+      },
+      "indices": [
+        30
+      ]
+    },
+    {
+      "sensitive_attribute": "race",
+      "quasi_key": "grey|black|old-aged",
+      "group_size": 2,
+      "emd": 0.5483870967741935,
+      "group_distribution": {
+        "Caucasian": 0.0,
+        "Asian": 0.5,
+        "Negroid": 0.0,
+        "Latino": 0.5
+      },
+      "global_distribution": {
+        "Caucasian": 0.1935483870967742,
+        "Asian": 0.2903225806451613,
+        "Negroid": 0.3548387096774194,
+        "Latino": 0.16129032258064516
+      },
+      "indices": [
+        0,
+        25
+      ]
+    },
+    {
+      "sensitive_attribute": "race",
+      "quasi_key": "grey|hazel|child",
+      "group_size": 2,
+      "emd": 0.4838709677419355,
+      "group_distribution": {
+        "Caucasian": 0.0,
+        "Asian": 0.0,
+        "Negroid": 0.5,
+        "Latino": 0.5
+      },
+      "global_distribution": {
+        "Caucasian": 0.1935483870967742,
+        "Asian": 0.2903225806451613,
+        "Negroid": 0.3548387096774194,
+        "Latino": 0.16129032258064516
+      },
+      "indices": [
+        1,
+        2
+      ]
+    },
+    {
+      "sensitive_attribute": "race",
+      "quasi_key": "brown|brown|middle-aged",
+      "group_size": 1,
+      "emd": 0.6451612903225806,
+      "group_distribution": {
+        "Caucasian": 0.0,
+        "Asian": 0.0,
+        "Negroid": 1.0,
+        "Latino": 0.0
+      },
+      "global_distribution": {
+        "Caucasian": 0.1935483870967742,
+        "Asian": 0.2903225806451613,
+        "Negroid": 0.3548387096774194,
+        "Latino": 0.16129032258064516
+      },
+      "indices": [
+        3
+      ]
+    },
+    {
+      "sensitive_attribute": "race",
+      "quasi_key": "blond|brown|child",
+      "group_size": 1,
+      "emd": 0.6451612903225806,
+      "group_distribution": {
+        "Caucasian": 0.0,
+        "Asian": 0.0,
+        "Negroid": 1.0,
+        "Latino": 0.0
+      },
+      "global_distribution": {
+        "Caucasian": 0.1935483870967742,
+        "Asian": 0.2903225806451613,
+        "Negroid": 0.3548387096774194,
+        "Latino": 0.16129032258064516
+      },
+      "indices": [
+        4
+      ]
+    },
+    {
+      "sensitive_attribute": "race",
+      "quasi_key": "brown|black|middle-aged",
+      "group_size": 1,
+      "emd": 0.7096774193548387,
+      "group_distribution": {
+        "Caucasian": 0.0,
+        "Asian": 1.0,
+        "Negroid": 0.0,
+        "Latino": 0.0
+      },
+      "global_distribution": {
+        "Caucasian": 0.1935483870967742,
+        "Asian": 0.2903225806451613,
+        "Negroid": 0.3548387096774194,
+        "Latino": 0.16129032258064516
+      },
+      "indices": [
+        5
+      ]
+    },
+    {
+      "sensitive_attribute": "race",
+      "quasi_key": "brown|black|child",
+      "group_size": 1,
+      "emd": 0.6451612903225806,
+      "group_distribution": {
+        "Caucasian": 0.0,
+        "Asian": 0.0,
+        "Negroid": 1.0,
+        "Latino": 0.0
+      },
+      "global_distribution": {
+        "Caucasian": 0.1935483870967742,
+        "Asian": 0.2903225806451613,
+        "Negroid": 0.3548387096774194,
+        "Latino": 0.16129032258064516
+      },
+      "indices": [
+        6
+      ]
+    },
+    {
+      "sensitive_attribute": "race",
+      "quasi_key": "blond|brown|old-aged",
+      "group_size": 1,
+      "emd": 0.8064516129032258,
+      "group_distribution": {
+        "Caucasian": 1.0,
+        "Asian": 0.0,
+        "Negroid": 0.0,
+        "Latino": 0.0
+      },
+      "global_distribution": {
+        "Caucasian": 0.1935483870967742,
+        "Asian": 0.2903225806451613,
+        "Negroid": 0.3548387096774194,
+        "Latino": 0.16129032258064516
+      },
+      "indices": [
+        7
+      ]
+    },
+    {
+      "sensitive_attribute": "race",
+      "quasi_key": "brown|green|old-aged",
+      "group_size": 1,
+      "emd": 0.8064516129032258,
+      "group_distribution": {
+        "Caucasian": 1.0,
+        "Asian": 0.0,
+        "Negroid": 0.0,
+        "Latino": 0.0
+      },
+      "global_distribution": {
+        "Caucasian": 0.1935483870967742,
+        "Asian": 0.2903225806451613,
+        "Negroid": 0.3548387096774194,
+        "Latino": 0.16129032258064516
+      },
+      "indices": [
+        8
+      ]
+    },
+    {
+      "sensitive_attribute": "race",
+      "quasi_key": "blond|green|young",
+      "group_size": 1,
+      "emd": 0.7096774193548387,
+      "group_distribution": {
+        "Caucasian": 0.0,
+        "Asian": 1.0,
+        "Negroid": 0.0,
+        "Latino": 0.0
+      },
+      "global_distribution": {
+        "Caucasian": 0.1935483870967742,
+        "Asian": 0.2903225806451613,
+        "Negroid": 0.3548387096774194,
+        "Latino": 0.16129032258064516
+      },
+      "indices": [
+        9
+      ]
+    },
+    {
+      "sensitive_attribute": "race",
+      "quasi_key": "blond|blue|old-aged",
+      "group_size": 1,
+      "emd": 0.6451612903225806,
+      "group_distribution": {
+        "Caucasian": 0.0,
+        "Asian": 0.0,
+        "Negroid": 1.0,
+        "Latino": 0.0
+      },
+      "global_distribution": {
+        "Caucasian": 0.1935483870967742,
+        "Asian": 0.2903225806451613,
+        "Negroid": 0.3548387096774194,
+        "Latino": 0.16129032258064516
+      },
+      "indices": [
+        10
+      ]
+    },
+    {
+      "sensitive_attribute": "race",
+      "quasi_key": "grey|hazel|middle-aged",
+      "group_size": 2,
+      "emd": 0.4838709677419355,
+      "group_distribution": {
+        "Caucasian": 0.0,
+        "Asian": 0.0,
+        "Negroid": 0.5,
+        "Latino": 0.5
+      },
+      "global_distribution": {
+        "Caucasian": 0.1935483870967742,
+        "Asian": 0.2903225806451613,
+        "Negroid": 0.3548387096774194,
+        "Latino": 0.16129032258064516
+      },
+      "indices": [
+        11,
+        16
+      ]
+    },
+    {
+      "sensitive_attribute": "race",
+      "quasi_key": "blond|hazel|old-aged",
+      "group_size": 1,
+      "emd": 0.7096774193548387,
+      "group_distribution": {
+        "Caucasian": 0.0,
+        "Asian": 1.0,
+        "Negroid": 0.0,
+        "Latino": 0.0
+      },
+      "global_distribution": {
+        "Caucasian": 0.1935483870967742,
+        "Asian": 0.2903225806451613,
+        "Negroid": 0.3548387096774194,
+        "Latino": 0.16129032258064516
+      },
+      "indices": [
+        12
+      ]
+    },
+    {
+      "sensitive_attribute": "race",
+      "quasi_key": "brown|brown|young",
+      "group_size": 1,
+      "emd": 0.8064516129032258,
+      "group_distribution": {
+        "Caucasian": 1.0,
+        "Asian": 0.0,
+        "Negroid": 0.0,
+        "Latino": 0.0
+      },
+      "global_distribution": {
+        "Caucasian": 0.1935483870967742,
+        "Asian": 0.2903225806451613,
+        "Negroid": 0.3548387096774194,
+        "Latino": 0.16129032258064516
+      },
+      "indices": [
+        13
+      ]
+    },
+    {
+      "sensitive_attribute": "race",
+      "quasi_key": "grey|hazel|old-aged",
+      "group_size": 1,
+      "emd": 0.6451612903225806,
+      "group_distribution": {
+        "Caucasian": 0.0,
+        "Asian": 0.0,
+        "Negroid": 1.0,
+        "Latino": 0.0
+      },
+      "global_distribution": {
+        "Caucasian": 0.1935483870967742,
+        "Asian": 0.2903225806451613,
+        "Negroid": 0.3548387096774194,
+        "Latino": 0.16129032258064516
+      },
+      "indices": [
+        14
+      ]
+    },
+    {
+      "sensitive_attribute": "race",
+      "quasi_key": "blond|hazel|child",
+      "group_size": 1,
+      "emd": 0.6451612903225806,
+      "group_distribution": {
+        "Caucasian": 0.0,
+        "Asian": 0.0,
+        "Negroid": 1.0,
+        "Latino": 0.0
+      },
+      "global_distribution": {
+        "Caucasian": 0.1935483870967742,
+        "Asian": 0.2903225806451613,
+        "Negroid": 0.3548387096774194,
+        "Latino": 0.16129032258064516
+      },
+      "indices": [
+        15
+      ]
+    },
+    {
+      "sensitive_attribute": "race",
+      "quasi_key": "brown|hazel|young",
+      "group_size": 1,
+      "emd": 0.8064516129032258,
+      "group_distribution": {
+        "Caucasian": 1.0,
+        "Asian": 0.0,
+        "Negroid": 0.0,
+        "Latino": 0.0
+      },
+      "global_distribution": {
+        "Caucasian": 0.1935483870967742,
+        "Asian": 0.2903225806451613,
+        "Negroid": 0.3548387096774194,
+        "Latino": 0.16129032258064516
+      },
+      "indices": [
+        17
+      ]
+    },
+    {
+      "sensitive_attribute": "race",
+      "quasi_key": "black|black|child",
+      "group_size": 1,
+      "emd": 0.7096774193548387,
+      "group_distribution": {
+        "Caucasian": 0.0,
+        "Asian": 1.0,
+        "Negroid": 0.0,
+        "Latino": 0.0
+      },
+      "global_distribution": {
+        "Caucasian": 0.1935483870967742,
+        "Asian": 0.2903225806451613,
+        "Negroid": 0.3548387096774194,
+        "Latino": 0.16129032258064516
+      },
+      "indices": [
+        18
+      ]
+    },
+    {
+      "sensitive_attribute": "race",
+      "quasi_key": "grey|black|young",
+      "group_size": 1,
+      "emd": 0.6451612903225806,
+      "group_distribution": {
+        "Caucasian": 0.0,
+        "Asian": 0.0,
+        "Negroid": 1.0,
+        "Latino": 0.0
+      },
+      "global_distribution": {
+        "Caucasian": 0.1935483870967742,
+        "Asian": 0.2903225806451613,
+        "Negroid": 0.3548387096774194,
+        "Latino": 0.16129032258064516
+      },
+      "indices": [
+        19
+      ]
+    },
+    {
+      "sensitive_attribute": "race",
+      "quasi_key": "blond|blue|middle-aged",
+      "group_size": 1,
+      "emd": 0.838709677419355,
+      "group_distribution": {
+        "Caucasian": 0.0,
+        "Asian": 0.0,
+        "Negroid": 0.0,
+        "Latino": 1.0
+      },
+      "global_distribution": {
+        "Caucasian": 0.1935483870967742,
+        "Asian": 0.2903225806451613,
+        "Negroid": 0.3548387096774194,
+        "Latino": 0.16129032258064516
+      },
+      "indices": [
+        20
+      ]
+    },
+    {
+      "sensitive_attribute": "race",
+      "quasi_key": "brown|hazel|child",
+      "group_size": 1,
+      "emd": 0.7096774193548387,
+      "group_distribution": {
+        "Caucasian": 0.0,
+        "Asian": 1.0,
+        "Negroid": 0.0,
+        "Latino": 0.0
+      },
+      "global_distribution": {
+        "Caucasian": 0.1935483870967742,
+        "Asian": 0.2903225806451613,
+        "Negroid": 0.3548387096774194,
+        "Latino": 0.16129032258064516
+      },
+      "indices": [
+        21
+      ]
+    },
+    {
+      "sensitive_attribute": "race",
+      "quasi_key": "blond|green|child",
+      "group_size": 1,
+      "emd": 0.7096774193548387,
+      "group_distribution": {
+        "Caucasian": 0.0,
+        "Asian": 1.0,
+        "Negroid": 0.0,
+        "Latino": 0.0
+      },
+      "global_distribution": {
+        "Caucasian": 0.1935483870967742,
+        "Asian": 0.2903225806451613,
+        "Negroid": 0.3548387096774194,
+        "Latino": 0.16129032258064516
+      },
+      "indices": [
+        22
+      ]
+    },
+    {
+      "sensitive_attribute": "race",
+      "quasi_key": "black|blue|middle-aged",
+      "group_size": 1,
+      "emd": 0.838709677419355,
+      "group_distribution": {
+        "Caucasian": 0.0,
+        "Asian": 0.0,
+        "Negroid": 0.0,
+        "Latino": 1.0
+      },
+      "global_distribution": {
+        "Caucasian": 0.1935483870967742,
+        "Asian": 0.2903225806451613,
+        "Negroid": 0.3548387096774194,
+        "Latino": 0.16129032258064516
+      },
+      "indices": [
+        23
+      ]
+    },
+    {
+      "sensitive_attribute": "race",
+      "quasi_key": "black|brown|old-aged",
+      "group_size": 1,
+      "emd": 0.8064516129032258,
+      "group_distribution": {
+        "Caucasian": 1.0,
+        "Asian": 0.0,
+        "Negroid": 0.0,
+        "Latino": 0.0
+      },
+      "global_distribution": {
+        "Caucasian": 0.1935483870967742,
+        "Asian": 0.2903225806451613,
+        "Negroid": 0.3548387096774194,
+        "Latino": 0.16129032258064516
+      },
+      "indices": [
+        24
+      ]
+    },
+    {
+      "sensitive_attribute": "race",
+      "quasi_key": "blond|black|young",
+      "group_size": 1,
+      "emd": 0.7096774193548387,
+      "group_distribution": {
+        "Caucasian": 0.0,
+        "Asian": 1.0,
+        "Negroid": 0.0,
+        "Latino": 0.0
+      },
+      "global_distribution": {
+        "Caucasian": 0.1935483870967742,
+        "Asian": 0.2903225806451613,
+        "Negroid": 0.3548387096774194,
+        "Latino": 0.16129032258064516
+      },
+      "indices": [
+        26
+      ]
+    },
+    {
+      "sensitive_attribute": "race",
+      "quasi_key": "black|blue|old-aged",
+      "group_size": 1,
+      "emd": 0.8064516129032258,
+      "group_distribution": {
+        "Caucasian": 1.0,
+        "Asian": 0.0,
+        "Negroid": 0.0,
+        "Latino": 0.0
+      },
+      "global_distribution": {
+        "Caucasian": 0.1935483870967742,
+        "Asian": 0.2903225806451613,
+        "Negroid": 0.3548387096774194,
+        "Latino": 0.16129032258064516
+      },
+      "indices": [
+        27
+      ]
+    },
+    {
+      "sensitive_attribute": "race",
+      "quasi_key": "brown|blue|young",
+      "group_size": 1,
+      "emd": 0.6451612903225806,
+      "group_distribution": {
+        "Caucasian": 0.0,
+        "Asian": 0.0,
+        "Negroid": 1.0,
+        "Latino": 0.0
+      },
+      "global_distribution": {
+        "Caucasian": 0.1935483870967742,
+        "Asian": 0.2903225806451613,
+        "Negroid": 0.3548387096774194,
+        "Latino": 0.16129032258064516
+      },
+      "indices": [
+        28
+      ]
+    },
+    {
+      "sensitive_attribute": "race",
+      "quasi_key": "grey|green|young",
+      "group_size": 1,
+      "emd": 0.7096774193548387,
+      "group_distribution": {
+        "Caucasian": 0.0,
+        "Asian": 1.0,
+        "Negroid": 0.0,
+        "Latino": 0.0
+      },
+      "global_distribution": {
+        "Caucasian": 0.1935483870967742,
+        "Asian": 0.2903225806451613,
+        "Negroid": 0.3548387096774194,
+        "Latino": 0.16129032258064516
+      },
+      "indices": [
+        29
+      ]
+    },
+    {
+      "sensitive_attribute": "race",
+      "quasi_key": "brown|brown|old-aged",
+      "group_size": 1,
+      "emd": 0.6451612903225806,
+      "group_distribution": {
+        "Caucasian": 0.0,
+        "Asian": 0.0,
+        "Negroid": 1.0,
+        "Latino": 0.0
+      },
+      "global_distribution": {
+        "Caucasian": 0.1935483870967742,
+        "Asian": 0.2903225806451613,
+        "Negroid": 0.3548387096774194,
+        "Latino": 0.16129032258064516
+      },
+      "indices": [
+        30
+      ]
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+[project]
+name = "privacyasst-simulation-cn"
+version = "1.0.0"
+description = "PrivacyAsst paper simulation with Chinese comments"
+requires-python = ">=3.9"
+dependencies = [
+    "numpy>=1.21",
+    "Pillow>=9.0",
+    "matplotlib>=3.5"
+]
+
+[tool.setuptools.packages.find]
+include = ["privacyasst_sim*"]
